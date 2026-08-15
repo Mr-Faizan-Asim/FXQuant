@@ -10,7 +10,7 @@ and paper trading.
 
 ## Stack
 
-This project runs on the Lovable TanStack Start runtime (React 19 + TypeScript + Vite + Tailwind v4
+This project runs on the TanStack Start runtime (React 19 + TypeScript + Vite + Tailwind v4
 + shadcn/ui), deployed to an edge worker. A Python/FastAPI service is not part of this runtime, so
 the whole pipeline — data access, indicators, model training, backtesting — is implemented in
 TypeScript. Server-only work (provider credentials, HTTP fetching) happens inside a server function;
@@ -87,8 +87,4 @@ validation, probabilistic signals with full explanation, regime detection, risk 
 out-of-sample backtesting with equity/drawdown curves and trade log, paper trading with positions,
 history and P&L, screener with filters, responsive dark terminal UI, error/empty/loading states.
 
-Not implemented yet (needs Lovable Cloud enabled for Postgres + auth): user accounts and login,
-server-side persistence of predictions/backtests/paper accounts, prediction-history evaluation after
-expiry, alerts, ensemble of multiple model families (Random Forest / gradient boosting / LSTM),
-and scheduled retraining jobs. The code is structured so these slot in behind the existing
-interfaces.
+
